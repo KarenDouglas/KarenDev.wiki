@@ -17,7 +17,7 @@ Welcome to the KarenDev wiki!
 - **Learners and Enthusiasts**: Individuals interested in following my coding journey and learning from my experiences.
 
 ## Core Sections:
-
+- **Landing Page**: a summary of every page with more animations and visuals
 - **About Me**: A brief bio and my professional journey.
 - **Projects**: A showcase of my best work, with descriptions and links.
 - **Skills**: A list or visual representation of my technical and soft skills.
