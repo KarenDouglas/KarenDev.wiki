@@ -33,8 +33,7 @@ Scroll down to see how I turn ideas into reality.
 - **Design Implementation**
 - **Frontend**
 - **Full Stack**
-- **Most Recent**
-- **Popular Projects**
+- **Most Recent** 
 
 ### Project Entry Outline
 
