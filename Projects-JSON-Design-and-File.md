@@ -33,6 +33,7 @@ Discover projects where I integrated external APIs to enhance functionality, con
       "projectCaseStudy": "",
       "projectSiteLink": "",
       "projectCodeLink": "",
+      "projectFunctionality": "",
       "projectChallenges": "",
       "projectReflections": "",
       "projectLastUpdated": ""
