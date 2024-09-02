@@ -1,0 +1,64 @@
+## Project Tags
+When the user filters projects here are the current tag options:
+### Team Projects
+ Explore collaborative projects where I worked closely with teams to develop innovative solutions and achieve shared goals.
+### Web Design
+Explore projects where I’ve crafted visually appealing and user-friendly website designs.
+### Design Implementation
+See how I’ve brought design concepts to life through precise and creative development.
+### Frontend Development
+Discover my work in building interactive and dynamic user interfaces with modern frontend technologies.
+### Full Stack Development 
+View projects where I’ve handled both frontend and backend development to deliver complete web solutions.
+### Backend Development
+Check out projects focusing on server-side logic, database management, and API integrations.
+### Most Recent
+ Browse my most recent projects, showcasing my latest skills and cutting-edge techniques.
+### Test-Driven Development
+ View projects where I utilized TDD to build reliable, maintainable software with a focus on quality and robust testing practices.
+
+## Project JSON Format
+
+```JSON
+   {
+      "projectTitle": "",
+      "projectImg": "",
+      "projectRole": [],
+      "projectTags": [],
+      "projectOverview": "",
+      "projectTechStack": [],
+      "projectDemos": "",
+      "projectCaseStudy": "",
+      "projectSiteLink": "",
+      "projectCodeLink": "",
+      "projectChallenges": "",
+      "projectReflections": "",
+      "projectLastUpdated": ""
+    }
+
+```
+
+## Project JSON Database
+
+```JSON
+{
+  "projects": [
+    {
+      "projectTitle": "",
+      "projectImg": "",
+      "projectRole": [],
+      "projectTags": [],
+      "projectOverview": "",
+      "projectTechStack": [],
+      "projectDemos": "",
+      "projectCaseStudy": "",
+      "projectSiteLink": "",
+      "projectCodeLink": "",
+      "projectChallenges": "",
+      "projectReflections": "",
+      "projectLastUpdated": ""
+    }
+  ]
+}
+
+```
