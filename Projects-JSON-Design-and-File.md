@@ -16,6 +16,8 @@ Check out projects focusing on server-side logic, database management, and API i
  Browse my most recent projects, showcasing my latest skills and cutting-edge techniques.
 ### Test-Driven Development
  View projects where I utilized TDD to build reliable, maintainable software with a focus on quality and robust testing practices.
+### 3rd Party APIs
+Discover projects where I integrated external APIs to enhance functionality, connect services, and create seamless user experiences.
 
 ## Project JSON Format
 
