@@ -18,6 +18,8 @@ Check out projects focusing on server-side logic, database management, and API i
  View projects where I utilized TDD to build reliable, maintainable software with a focus on quality and robust testing practices.
 ### 3rd Party APIs
 Discover projects where I integrated external APIs to enhance functionality, connect services, and create seamless user experiences.
+### Responsive Design
+Explore projects built with a mobile-first approach, ensuring seamless and optimal user experiences across all devices and screen sizes.
 
 ## Project JSON Format
 
