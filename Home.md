@@ -7,4 +7,4 @@ Pages:
 
 
 ## Potential Tech Stack
-- marked:to dynamically generate Markdown content for the frontend.
+- **marked**:to dynamically generate Markdown content for the frontend.
