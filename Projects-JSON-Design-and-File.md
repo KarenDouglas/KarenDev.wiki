@@ -23,7 +23,7 @@ Explore projects built with a mobile-first approach, ensuring seamless and optim
 
 ## Project Data Format
 
-```json
+```js
  {
   projectTitle: "",
   projectImg: "",
