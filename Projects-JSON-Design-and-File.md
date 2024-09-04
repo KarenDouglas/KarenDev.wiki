@@ -21,27 +21,27 @@ Discover projects where I integrated external APIs to enhance functionality, con
 ### Responsive Design
 Explore projects built with a mobile-first approach, ensuring seamless and optimal user experiences across all devices and screen sizes.
 
-## Project JSON Format
+## Project Data Format
 
-```JSON
-   {
-      "projectTitle": "",
-      "projectImg": "",
-      "projectRole": [],
-      "projectTags": [],
-      "projectOverview": "",
-      "projectTechStack": [],
-      "projectDemos": "",
-      "projectCaseStudy": "",
-      "projectSiteLink": "",
-      "projectCodeLink": "",
-      "projectFunctionality": "",
-      "projectChallenges": "",
-      "projectReflections": "",
-      "projectLastUpdated": ""
-    }
 
-```
+ {
+  projectTitle: "",
+  projectImg: "",
+  projectRole: [],
+  projectTags: [],
+  projectOverview: "",
+  projectTechStack: [],
+  projectDemos: "",
+  projectCaseStudy: "",
+  projectSiteLink: "",
+  projectCodeLink: "",
+  projectFeatureOverview: "",
+  projectKeyFeatures: [],
+  projectAdvancedFeatures: [],
+  projectChallenges: "",
+  projectReflections: "",
+  projectLastUpdated: ""
+}
 
 ## Project JSON Database
 
