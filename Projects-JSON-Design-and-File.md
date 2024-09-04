@@ -62,7 +62,7 @@ Explore projects built with a mobile-first approach, ensuring seamless and optim
       "projectSiteLink": "",
       "projectCodeLink": "",
       "projectChallenges": "",
-      "projectReflections": "",
+      "projectWhatILearned": [],
       "projectLastUpdated": ""
     }
   ]
