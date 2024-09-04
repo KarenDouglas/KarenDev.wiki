@@ -23,25 +23,26 @@ Explore projects built with a mobile-first approach, ensuring seamless and optim
 
 ## Project Data Format
 
-```js
- {
-  projectTitle: "",
-  projectImg: "",
-  projectRole: [],
-  projectTags: [],
-  projectOverview: "",
-  projectTechStack: [],
-  projectDemos: "",
-  projectCaseStudy: "",
-  projectSiteLink: "",
-  projectCodeLink: "",
-  projectFeatureOverview: "",
-  projectKeyFeatures: [],
-  projectAdvancedFeatures: [],
-  projectChallenges: "",
-  projectReflections: "",
-  projectLastUpdated: ""
+```json
+{
+  "projectTitle": "",
+  "projectImg": "",
+  "projectRole": [],
+  "projectTags": [],
+  "projectOverview": "",
+  "projectTechStack": [],
+  "projectDemos": "",
+  "projectCaseStudy": "",
+  "projectSiteLink": "",
+  "projectCodeLink": "",
+  "projectFeatureOverview": "",
+  "projectKeyFeatures": [],
+  "projectAdvancedFeatures": [],
+  "projectChallenges": "",
+  "projectWhatILearned": "",
+  "projectLastUpdated": ""
 }
+
 ```
 
 ## Project JSON Database
