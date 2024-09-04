@@ -23,7 +23,7 @@ Explore projects built with a mobile-first approach, ensuring seamless and optim
 
 ## Project Data Format
 
-
+```json
  {
   projectTitle: "",
   projectImg: "",
@@ -42,6 +42,7 @@ Explore projects built with a mobile-first approach, ensuring seamless and optim
   projectReflections: "",
   projectLastUpdated: ""
 }
+```
 
 ## Project JSON Database
 
