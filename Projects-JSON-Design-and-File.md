@@ -4,6 +4,7 @@
 - Contributor / Team Member
 - Full Stack Developer
 - Backend Developer
+- API Developer
 - Scrum Master
 
 
@@ -33,6 +34,8 @@ Explore projects built with a mobile-first approach, ensuring seamless and optim
 Discover projects I've led, showcasing my ability to deliver high-quality solutions through agile methodologies and effective team leadership.
 ### Open Source Contribution
 Explore my open source contributions, where I collaborate with the community to enhance and maintain impactful software projects.
+### API Development
+Discover my API development projects, where I build efficient and scalable APIs to enable seamless data communication and enhance application performance.
 
 ## Project Data Format
 
