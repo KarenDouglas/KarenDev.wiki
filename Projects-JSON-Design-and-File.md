@@ -1,3 +1,12 @@
+## Project Roles
+- Frontend Developer
+- Web Designer
+- Contributor / Team Member
+- Full Stack Developer
+- Backend Developer
+- Scrum Master
+
+
 ## Project Tags
 When the user filters projects here are the current tag options:
 ### Team Projects
@@ -20,6 +29,8 @@ Check out projects focusing on server-side logic, database management, and API i
 Discover projects where I integrated external APIs to enhance functionality, connect services, and create seamless user experiences.
 ### Responsive Design
 Explore projects built with a mobile-first approach, ensuring seamless and optimal user experiences across all devices and screen sizes.
+### Scrum Master
+Discover projects I've led, showcasing my ability to deliver high-quality solutions through agile methodologies and effective team leadership.
 
 ## Project Data Format
 
