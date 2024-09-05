@@ -31,6 +31,8 @@ Discover projects where I integrated external APIs to enhance functionality, con
 Explore projects built with a mobile-first approach, ensuring seamless and optimal user experiences across all devices and screen sizes.
 ### Scrum Master
 Discover projects I've led, showcasing my ability to deliver high-quality solutions through agile methodologies and effective team leadership.
+### Open Source Contribution
+Explore my open source contributions, where I collaborate with the community to enhance and maintain impactful software projects.
 
 ## Project Data Format
 
