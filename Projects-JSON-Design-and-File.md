@@ -6,6 +6,7 @@
 - Backend Developer
 - API Developer
 - Scrum Master
+- QA Developer
 
 
 ## Project Tags
@@ -36,6 +37,8 @@ Discover projects I've led, showcasing my ability to deliver high-quality soluti
 Explore my open source contributions, where I collaborate with the community to enhance and maintain impactful software projects.
 ### API Development
 Discover my API development projects, where I build efficient and scalable APIs to enable seamless data communication and enhance application performance.
+### Testing
+Discover my work as a QA Developer, where I ensure the delivery of high-quality software through meticulous testing, and automation.
 
 ### CORs Management
 Explore how I configure cross-origin resource sharing settings to manage and control secure data access between different domains.
