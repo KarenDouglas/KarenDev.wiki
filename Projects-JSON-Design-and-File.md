@@ -46,6 +46,17 @@ Explore how I configure cross-origin resource sharing settings to manage and con
 ### CLI Tool
 Explore my command-line interface projects, where I develop efficient and user-friendly tools that streamline workflows and automate tasks, enhancing productivity for developers and end-users alike.
 
+### PWA Development
+Explore my projects focused on Progressive Web Application (PWA) development, where I build responsive, offline-capable apps that deliver a seamless user experience by combining the best features of web and native applications.
+
+
+
+
+
+
+
+
+
 ## Project Data Format
 
 ```json
