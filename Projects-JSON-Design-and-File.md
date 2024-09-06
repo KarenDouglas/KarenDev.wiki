@@ -37,6 +37,9 @@ Explore my open source contributions, where I collaborate with the community to 
 ### API Development
 Discover my API development projects, where I build efficient and scalable APIs to enable seamless data communication and enhance application performance.
 
+### CORs Management
+Explore how I configure cross-origin resource sharing settings to manage and control secure data access between different domains.
+
 ## Project Data Format
 
 ```json
