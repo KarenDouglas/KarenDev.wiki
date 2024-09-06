@@ -43,6 +43,9 @@ Discover my work as a QA Developer, where I ensure the delivery of high-quality 
 ### CORs Management
 Explore how I configure cross-origin resource sharing settings to manage and control secure data access between different domains.
 
+### CLI Tool
+Explore my command-line interface projects, where I develop efficient and user-friendly tools that streamline workflows and automate tasks, enhancing productivity for developers and end-users alike.
+
 ## Project Data Format
 
 ```json
